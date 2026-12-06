@@ -8,7 +8,7 @@ export const projects = [
     title: "ATS Screener",
     subtitle: "Your resume vs. 6 real enterprise ATS engines",
     problem:
-      "Most free ATS checkers hand you a single made-up score and paywall everything useful behind it. Job seekers had no way to know how their resume would actually be parsed by the specific hiring platforms real companies use, Workday, Greenhouse, Taleo, and others, each of which scores resumes differently based on undocumented internal logic.",
+      "## The Tyre manufacturing involves multiple complex production stages and machines. Engineers often face challenges such as machine breakdowns, technical faults, and production interruptions.Finding the right solution can require searching through lengthy troubleshooting manuals, technical documents, or waiting for senior engineers. This process can be time-consuming and delay production.The challenge is to make technical knowledge easier to access so engineers can identify problems and find relevant solutions faster.",
     approach: [
       "Reverse-engineered and documented how six major ATS platforms actually parse resumes: their section detection, keyword weighting, and formatting penalties, by studying public engineering blog posts, patents, and observed parsing behavior.",
       "Built a client-side parsing layer so resumes never leave the browser unnecessarily; only the extracted plain text is sent onward, keeping the raw file private.",

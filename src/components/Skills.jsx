@@ -48,7 +48,7 @@ const stages = [
     icon: Server,
     title: "Serve",
     sub: "apis & quality",
-    skills: ["FastAPI", "Node.js", "Evals", "Observability"],
+    skills: ["FastAPI", "Node.js", "Evals", "Observability","LLM Security (OWASP Top 10)"],
   },
   {
     icon: Rocket,
