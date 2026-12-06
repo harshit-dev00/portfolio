@@ -5,8 +5,8 @@ export const projects = [
     year: "2026",
     status: "Actively maintained",
     url: "ats-screener.vercel.app",
-    title: "ATS Screener",
-    subtitle: "Your resume vs. 6 real enterprise ATS engines",
+    title: "FactoryFix AI",
+    subtitle: "AI-Powered Troubleshooting Assistant for Smarter and Faster Tyre Manufacturing",
     problem:
       "## The Tyre manufacturing involves multiple complex production stages and machines. Engineers often face challenges such as machine breakdowns, technical faults, and production interruptions.Finding the right solution can require searching through lengthy troubleshooting manuals, technical documents, or waiting for senior engineers. This process can be time-consuming and delay production.The challenge is to make technical knowledge easier to access so engineers can identify problems and find relevant solutions faster.",
     approach: [
